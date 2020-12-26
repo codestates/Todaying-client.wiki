@@ -5,7 +5,8 @@
   - [임채영](https://github.com/codestates/Todaying-client/wiki/%EC%9E%84%EC%B1%84%EC%98%81)
   - [피승권](https://github.com/codestates/Todaying-client/wiki/%ED%94%BC%EC%8A%B9%EA%B6%8C)
   - [강원준](https://github.com/codestates/Todaying-client/wiki/%EA%B0%95%EC%9B%90%EC%A4%80)
-- 기획  
+- 기획
+  - [Skill](https://github.com/codestates/Todaying-client/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)  
   - [Workflow](https://github.com/codestates/Todaying-client/wiki/workflow)
   - Front-end
     - [Wireframe](https://github.com/codestates/Todaying-client/wiki/Wireframe)
