@@ -6,7 +6,7 @@
   - [피승권](https://github.com/codestates/Todaying-client/wiki/%ED%94%BC%EC%8A%B9%EA%B6%8C)
   - [강원준](https://github.com/codestates/Todaying-client/wiki/%EA%B0%95%EC%9B%90%EC%A4%80)
 - 기획  
-  - [workflow](https://github.com/codestates/Todaying-client/wiki/workflow)
+  - [Workflow](https://github.com/codestates/Todaying-client/wiki/workflow)
   - Front-end
     - [Wireframe](https://github.com/codestates/Todaying-client/wiki/Wireframe)
     - [UI Design](https://github.com/codestates/Todaying-client/wiki/UI-Design)
