@@ -1,4 +1,4 @@
-<img src="./README_IMAGE/Logo.png" width="600px" height="200px" alt="TodayingLogo"></img><br/>
+![image](https://github.com/codestates/Todaying-client/raw/master/README_IMAGE/Logo.png)
 
 # **Todaying :pencil2::blue_book:**
 
