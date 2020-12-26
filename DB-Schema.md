@@ -1,1 +1,2 @@
-<img src="./README_IMAGE/database_schema.png" width="650px" height="500px" alt="data_schema"></img><br/>
+
+![dbschema](./README_IMAGE/database_schema.png)
