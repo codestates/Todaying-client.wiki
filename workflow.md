@@ -21,6 +21,8 @@
 <img width="648" alt="스크린샷 2020-12-27 오전 10 20 43" src="https://user-images.githubusercontent.com/68838884/103161979-68911980-482d-11eb-93da-63d72f50576d.png">
 </details>
 
+--- 
+
 ## Server-side workflow
 
 ![메인 플로우 (2)](https://user-images.githubusercontent.com/68472067/103150946-94c08200-47bc-11eb-97d9-957c1336ef70.png)
