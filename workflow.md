@@ -1,4 +1,4 @@
-## client-side workflow
+## Client-side workflow
 <img src="https://user-images.githubusercontent.com/68838884/103161971-4dbea500-482d-11eb-85c3-7f1007d4a4d1.png" alt="workflow client" />
 <details>
 <summary>로그인 & 메인페이지 진입 전단계</summary>
@@ -20,7 +20,8 @@
 <summary>로그아웃</summary>
 <img width="648" alt="스크린샷 2020-12-27 오전 10 20 43" src="https://user-images.githubusercontent.com/68838884/103161979-68911980-482d-11eb-93da-63d72f50576d.png">
 </details>
-## server-side workflow
+
+## Server-side workflow
 
 ![메인 플로우 (2)](https://user-images.githubusercontent.com/68472067/103150946-94c08200-47bc-11eb-97d9-957c1336ef70.png)
 
