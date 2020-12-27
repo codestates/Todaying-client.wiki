@@ -1,4 +1,5 @@
 ## Client-side workflow
+** 이미지 클릭시 miro로 이동되며 더 크게 보실 수 있습니다
 <img src="https://user-images.githubusercontent.com/68838884/103161971-4dbea500-482d-11eb-85c3-7f1007d4a4d1.png" alt="workflow client" />
 <details>
 <summary>로그인 & 메인페이지 진입 전단계</summary>
