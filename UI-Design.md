@@ -1,1 +1,1 @@
-<img src="https://user-images.githubusercontent.com/68838884/103161323-50b49800-4823-11eb-971b-86c4190c15be.png" alt="UI design" />
+<img src="https://user-images.githubusercontent.com/68838884/103161332-7b9eec00-4823-11eb-93e2-6c0dfc410c4b.png" alt="UI design" />
